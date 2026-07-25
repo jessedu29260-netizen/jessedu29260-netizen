@@ -19,6 +19,8 @@ npx create-booboo
 
 See it before you install it → **[booboo-black.vercel.app](https://booboo-black.vercel.app)** — a live brain in your browser, no signup.
 
+Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) under Knowledge & Memory.
+
 ---
 
 Most of what I run is private infrastructure. Happy to walk through any of it.
