@@ -9,7 +9,7 @@ I build AI systems that run real businesses end to end. Not demos — nine proje
 - Custom MCP servers (Python + TypeScript) wiring those agents into mail, analytics, publishing, storefronts and databases
 - The product surfaces on top — Next/TypeScript apps, PWAs, Capacitor iOS wrappers, Supabase backends, print-on-demand storefronts, newsletter and multi-account social dispatch
 
-### 🐾 [Booboo](https://github.com/jessedu29260-netizen/booboo) — the unified operational brain
+### 🐾 [Booboo](https://github.com/jessymariau/booboo) — the unified operational brain
 
 MIT · MCP-native · published on npm. Emit one small JSON spec and get a 3D graph, a REST API and an MCP server out of it. Renders a million-node graph at 60fps in the browser.
 
